@@ -17,7 +17,8 @@ export const siteIdentity = {
   companyName: "Evelops Jakub Gawron",
   title: "Senior Software Engineer",
   service: "Computer engineering",
-  payer: "ATOS",
+  payer: "Atos",
+  employmentBlurb: "Hands-on engineering on Atos initiatives.",
   email: "jakubhgawron96@outlook.com",
   phone: "+55 32988030026",
   address: {
@@ -74,7 +75,7 @@ export const testimonials = [
     content:
       "Jakub delivered high-quality work, communicated clearly, and shipped on time.",
     name: "Engineering Manager",
-    title: "ATOS",
+    title: "Atos",
     img: atos,
     isLogo: true,
   },

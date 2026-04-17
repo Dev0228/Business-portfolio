@@ -18,7 +18,7 @@ const Navbar = () => {
           </span>
         </div>
         <div className='hidden md:flex items-center'>
-          <img src={atos} alt="ATOS" className="w-[86px] h-[26px] object-contain" />
+          <img src={atos} alt="Atos" className="w-[86px] h-[26px] object-contain" />
         </div>
       </a>
       <ul className='list-none sm:flex hidden justify-end items-center flex-1'>

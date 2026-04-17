@@ -16,7 +16,7 @@ const Footer = () => {
             </span>
           </a>
           <p className={`${styles.paragraph} mt-4 max-w-[420px]`}>
-            Currently working at {siteIdentity.payer}. Reach out for software engineering and computer engineering services.
+            {siteIdentity.employmentBlurb} Reach out for software engineering and computer engineering services.
           </p>
         </div>
         <div className='flex-[1.5] w-full flex flex-row justify-between flex-wrap md:mt-0 mt-10'>

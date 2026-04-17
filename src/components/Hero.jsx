@@ -33,10 +33,10 @@ const Hero = () => {
         </h1>
         <p className={`${styles.paragraph} max-w-[470px] mt-5`}>
           {siteIdentity.fullName} · {siteIdentity.title}. I build reliable software with a focus on performance,
-          maintainability, and delivery. Currently working at {siteIdentity.payer}.
+          maintainability, and delivery. {siteIdentity.employmentBlurb}
         </p>
         <div className="flex flex-row items-center mt-6">
-          <img src={atos} alt="ATOS" className="w-[120px] h-[36px] object-contain" />
+          <img src={atos} alt="Atos" className="w-[120px] h-[36px] object-contain" />
         </div>
       </div>
       <div className={`flex-1 flex ${styles.flexCenter} md:my-0 my-10 relative`}>
